@@ -1,0 +1,6 @@
+[
+  {"id":"A","source_url":"https://news.example/a","source_published_at":"2026-12-12T08:00:00Z","stage":"published"},
+  {"id":"B","source_url":"https://news.example/b","stage":"awaiting_processing"},
+  {"id":"C","source_url":"https://news.example/c","stage":"text_unavailable"},
+  {"id":"D","source_url":"https://news.example/a?utm_source=example","stage":"duplicate","duplicate_of":"A"}
+]
